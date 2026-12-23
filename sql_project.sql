@@ -2,7 +2,7 @@ DROP DATABASE IF EXISTS ecommerce_sales_analytics;
 CREATE DATABASE ecommerce_sales_analytics;
 USE ecommerce_sales_analytics;
 
--- ---------- TABLES ----------
+-- ---------- TABLES ---------
 
 CREATE TABLE customers (
   customer_id INT PRIMARY KEY,
